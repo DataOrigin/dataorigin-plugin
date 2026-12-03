@@ -19,7 +19,7 @@
     "events",
     "leads"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://dataorigin.es/en/docs/mcp/",
   "supportUrl": "https://dataorigin.es/en/contact-us/",
   "privacyPolicyUrl": "https://dataorigin.es/en/privacy/",

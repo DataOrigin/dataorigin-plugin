@@ -41,8 +41,8 @@
           "How many DataOrigin credits do I have left?"
         ],
         "brandColor": "#F2A267",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
       },
       "review": {
         "demo_recording_url": "https://youtu.be/Dv3XMypW_G8",

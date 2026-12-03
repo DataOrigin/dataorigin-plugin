@@ -17,5 +17,5 @@
     "events",
     "leads"
   ],
-  "logo": "assets/icon.png"
+  "logo": ".claude-plugin/icon.png"
 }
