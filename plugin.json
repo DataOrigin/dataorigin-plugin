@@ -40,9 +40,7 @@
           "Show me the Italian exhibitors of Fruit Attraction with more than 50 employees.",
           "How many DataOrigin credits do I have left?"
         ],
-        "brandColor": "#F2A267",
-        "composerIcon": "./.claude-plugin/icon.png",
-        "logo": "./.claude-plugin/icon.png"
+        "brandColor": "#F2A267"
       },
       "review": {
         "demo_recording_url": "https://youtu.be/Dv3XMypW_G8",
